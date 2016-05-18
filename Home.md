@@ -18,7 +18,7 @@ Using the command line, navigate to the target folder and ```java -jar TopicMode
 
 2. Single click on ```Select Output File``` and choose where you want to store the results
 
-3. Adjust the number of topics and modify the RegEx for tokenisation. The one by default does tokenise languages with diacritics and accents. More info on create a RegEx [here](https://regex101.com/).
+3. Adjust the number of topics and modify the RegEx for tokenisation. The one by default does tokenise languages with diacritics and accents. More info on how to create a RegEx [here](https://regex101.com/).
 
 4. Single click on ```Advanced...``` to adjust the different options: 
   *  ```Stopword file``` is a one-word-per-line text file containing stop words, i.e. tokens/words that should not be taken into account because they create noise (typical examples include *he*, *she*, *it*, *is*, etc.). The MALLET English stopword file is used by default, you **must** use a different one if you work with another language. 
