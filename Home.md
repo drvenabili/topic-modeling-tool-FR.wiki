@@ -8,6 +8,8 @@ Double-click on TopicModelingTool-FR.jar in the target folder
 ### Linux
 Using the command line, navigate to the target folder and ```java -jar TopicModelingTool-FR.jar```
 
+
+
 ## Actually using the software
 
 ![](https://i.imgur.com/mlKBOOh.png)
